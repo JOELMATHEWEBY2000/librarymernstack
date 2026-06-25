@@ -1,0 +1,42 @@
+.book-card {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+    transition: .3s;
+}
+
+.book-card:hover{
+    transform: translateY(-5px);
+}
+
+.book-image{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.book-card .card-body{
+    padding:18px;
+}
+
+.book-title{
+    font-size:22px;
+    color:#198754;
+    margin-bottom:15px;
+}
+
+.book-info{
+    margin-bottom:8px;
+}
+
+.book-actions{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+}
+
+.book-actions .btn{
+    width:48%;
+}
